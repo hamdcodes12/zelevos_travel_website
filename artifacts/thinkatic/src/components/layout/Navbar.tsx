@@ -12,6 +12,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "International Tours", href: "/#curated-packages" },
   { label: "Services", href: "/services" },
   { label: "Global Delivery", href: "/global-delivery" },
   { label: "BPO Partner Benefits", href: "/bpo-partner-benefits" },

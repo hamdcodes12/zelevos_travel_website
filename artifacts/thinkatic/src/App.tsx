@@ -50,6 +50,9 @@ const RequestProposalPage = lazy(() => import("@/pages/RequestProposalPage"));
 const ApplyOnlinePage    = lazy(() => import("@/pages/ApplyOnlinePage"));
 const PublicTicketPage   = lazy(() => import("@/pages/PublicTicketPage"));
 const NotFound           = lazy(() => import("@/pages/not-found"));
+const TravelPackageDetailPage = lazy(() => import("@/pages/TravelPackageDetailPage"));
+const TravelBookingPage = lazy(() => import("@/pages/TravelBookingPage"));
+const MyTripsPage = lazy(() => import("@/pages/MyTripsPage"));
 
 // Admin pages — only loaded when explicitly navigated to
 const AdminLoginPage     = lazy(() => import("@/pages/AdminLoginPage"));
@@ -101,6 +104,9 @@ function Router() {
         <Route path="/process" component={ProcessPage} />
         <Route path="/about" component={AboutPage} />
         <Route path="/contact" component={ContactPage} />
+        <Route path="/travel/:slug" component={TravelPackageDetailPage} />
+        <Route path="/travel/book/:slug" component={TravelBookingPage} />
+        <Route path="/my-trips" component={MyTripsPage} />
         <Route path="/pricing" component={PricingPage} />
         {/* ── Thinkatic Legal Center: 12 Canonical Policies & Agreements (19 Sep 2026) ── */}
         <Route path="/legal/:slug" component={LegalPage} />

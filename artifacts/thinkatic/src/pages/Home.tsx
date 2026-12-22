@@ -12,6 +12,7 @@ import { IndustriesGridSection } from "@/components/sections/IndustriesGridSecti
 import { MeasureWhatMattersSection } from "@/components/sections/MeasureWhatMattersSection";
 import { FinalHomeCTASection } from "@/components/sections/FinalHomeCTASection";
 import { useSEO } from "@/hooks/useSEO";
+import { CuratedPackagesSection } from "@/components/sections/CuratedPackagesSection";
 
 export default function Home() {
   useSEO({
@@ -25,6 +26,8 @@ export default function Home() {
     <Layout>
       {/* 1. Full-Width Hero (Current approved UI, completely untouched) */}
       <Hero />
+
+      <CuratedPackagesSection />
 
       {/* 2. Value Strip (6 refined cards below Hero) */}
       <FeatureIconRow />

@@ -29,6 +29,7 @@ import bpoStatusRouter from "./bpoStatus.js";
 import publicTicketsRouter from "./publicTickets.js";
 import featureControlRouter from "./featureControl.js";
 import bpoConnectRouter from "./bpoConnect.js";
+import travelRouter from "./travel.js";
 
 const router: IRouter = Router();
 
@@ -63,6 +64,7 @@ router.use(bpoIntegrationsRouter);
 router.use(partnerRouter);
 router.use(bpoConnectRouter);
 router.use(chatRouter);
+router.use(travelRouter);
 
 export default router;
 

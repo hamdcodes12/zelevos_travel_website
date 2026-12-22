@@ -56,6 +56,7 @@ import AdminAgreementsPanel from "@/components/admin/AdminAgreementsPanel";
 import AdminMeetingsPanel from "@/components/admin/AdminMeetingsPanel";
 import AdminBillingInvoicesPanel from "@/components/admin/AdminBillingInvoicesPanel";
 import AdminServicesPlansControlCentre from "@/components/admin/AdminServicesPlansControlCentre";
+import AdminTravelPackagesPanel from "@/components/admin/AdminTravelPackagesPanel";
 import AdminWithdrawalsControlCentre from "@/components/admin/AdminWithdrawalsControlCentre";
 import AdminBpoApprovalsPanel from "@/components/admin/AdminBpoApprovalsPanel";
 import AdminBpoConnectSection from "@/components/admin/AdminBpoConnectSection";
@@ -1927,7 +1928,7 @@ export default function AdminDashboardPage() {
 
               {/* Services & Plans Tab — Master Control Centre */}
               {tab === "plans" && (
-                <AdminServicesPlansControlCentre />
+                <div className="space-y-6"><AdminServicesPlansControlCentre /><AdminTravelPackagesPanel /></div>
               )}
 
               {/* Analytics Tab */}
