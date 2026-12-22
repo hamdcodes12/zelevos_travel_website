@@ -1697,7 +1697,7 @@ export default function BpoAgentManagement({
               setOnboardSuccessCode(null);
               setForm({
                 ...initialFormState,
-                centreId: effectiveCentres.length === 1 ? String(effectiveCentres[0].id) : "",
+                centreName: effectiveCentres.length === 1 ? effectiveCentres[0].name : "",
               });
               setOnboardingOpen(true);
             }}
